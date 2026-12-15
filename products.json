@@ -1,0 +1,10 @@
+{
+  "toilet":      {"image": "images/toilet.png",      "price": "₹49 / 500 ML", "name": {"gu": "ટોઇલેટ ક્લીનર",        "hi": "टॉयलेट क्लीनर",       "en": "Toilet Cleaner"}},
+  "detergent":   {"image": "images/detergent.png",   "price": "₹120 / 1 L",   "name": {"gu": "લોન્ડ્રી ડિટર્જન્ટ",     "hi": "लॉन्ड्री डिटर्जेंट",    "en": "Laundry Detergent"}},
+  "dishwash":    {"image": "images/dishwash.png",    "price": "₹80 / 1 L",    "name": {"gu": "ડિશવોશ લિક્વિડ",       "hi": "डिशवॉश लिक्विड",      "en": "Dishwash Liquid"}},
+  "floor":       {"image": "images/floor.png",       "price": "₹60 / 1 L",    "name": {"gu": "વ્હાઇટ ફ્લોર ક્લીનર",   "hi": "व्हाइट फ्लोर क्लीनर",   "en": "White Floor Cleaner"}},
+  "floor_pink":  {"image": "images/floor_pink.png",  "price": "₹69 / 1 L",    "name": {"gu": "પિંક ફ્લોર ક્લીનર",     "hi": "पिंक फ्लोर क्लीनर",    "en": "Pink Floor Cleaner"}},
+  "floor_black": {"image": "images/floor_black.png", "price": "₹69 / 1 L",    "name": {"gu": "બ્લેક ફ્લોર ક્લીનર",    "hi": "ब्लैक फ्लोर क्लीनर",   "en": "Black Floor Cleaner"}},
+  "mojito":      {"image": "images/mojito.png",      "price": "₹70 / 500 ML", "name": {"gu": "મોજીટો હેન્ડ વોશ",      "hi": "मोजीटो हैंड वॉश",     "en": "Mojito Hand Wash"}},
+  "handwash":    {"image": "images/handwash.png",    "price": "₹70 / 500 ML", "name": {"gu": "શિયા બટર હેન્ડ વોશ",    "hi": "शिया बटर हैंड वॉश",   "en": "Shea Butter Hand Wash"}}
+}

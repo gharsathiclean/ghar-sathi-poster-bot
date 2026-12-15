@@ -1,0 +1,24 @@
+{
+  "_help": "Keys are MM-DD (every year) or YYYY-MM-DD (that date only, wins over MM-DD). Add moving festivals here by exact date if you don't use the Google Calendar API. 'product' is optional (see products.json ids).",
+
+  "01-01": {"emoji": "🎉", "title": {"gu": "નવા વર્ષની શુભકામનાઓ", "hi": "नववर्ष की शुभकामनाएं", "en": "Happy New Year"}, "sub": {"gu": "નવું વર્ષ, નવી ચમક", "hi": "नया साल, नई चमक", "en": "New year, fresh shine"}},
+  "01-14": {"emoji": "🪁", "title": {"gu": "ઉત્તરાયણની શુભકામનાઓ", "hi": "उत्तरायण की शुभकामनाएं", "en": "Happy Uttarayan"}, "sub": {"gu": "કાઈ પો છે!", "hi": "काई पो छे!", "en": "Kai Po Che!"}},
+  "01-26": {"emoji": "🇮🇳", "title": {"gu": "ગણતંત્ર દિવસની શુભકામનાઓ", "hi": "गणतंत्र दिवस की शुभकामनाएं", "en": "Happy Republic Day"}, "sub": {"gu": "જય હિન્દ", "hi": "जय हिंद", "en": "Jai Hind"}},
+  "03-08": {"emoji": "👩", "title": {"gu": "મહિલા દિવસની શુભકામનાઓ", "hi": "महिला दिवस की शुभकामनाएं", "en": "Happy Women's Day"}, "sub": {"gu": "ઘરની શક્તિને સલામ", "hi": "घर की शक्ति को सलाम", "en": "Salute to the strength of every home"}},
+  "03-22": {"emoji": "💧", "title": {"gu": "વિશ્વ જળ દિવસ", "hi": "विश्व जल दिवस", "en": "World Water Day"}, "sub": {"gu": "પાણી બચાવો, ભવિષ્ય બચાવો", "hi": "पानी बचाओ, भविष्य बचाओ", "en": "Save water, save the future"}},
+  "04-14": {"emoji": "🇮🇳", "title": {"gu": "આંબેડકર જયંતી", "hi": "अंबेडकर जयंती", "en": "Ambedkar Jayanti"}, "sub": {"gu": "બાબાસાહેબને નમન", "hi": "बाबासाहेब को नमन", "en": "Remembering Dr. B. R. Ambedkar"}},
+  "04-22": {"emoji": "🌍", "title": {"gu": "પૃથ્વી દિવસ", "hi": "पृथ्वी दिवस", "en": "Earth Day"}, "sub": {"gu": "સ્વચ્છ ઘર, સ્વચ્છ પૃથ્વી", "hi": "साफ घर, साफ धरती", "en": "Clean homes, clean planet"}},
+  "05-01": {"emoji": "🦁", "title": {"gu": "ગુજરાત સ્થાપના દિવસ", "hi": "गुजरात स्थापना दिवस", "en": "Gujarat Foundation Day"}, "sub": {"gu": "જય જય ગરવી ગુજરાત", "hi": "जय जय गरवी गुजरात", "en": "Jai Jai Garvi Gujarat"}},
+  "06-05": {"emoji": "🌳", "title": {"gu": "વિશ્વ પર્યાવરણ દિવસ", "hi": "विश्व पर्यावरण दिवस", "en": "World Environment Day"}, "sub": {"gu": "પ્રકૃતિની સંભાળ, ઘરથી શરૂ", "hi": "प्रकृति की देखभाल, घर से शुरू", "en": "Caring for nature starts at home"}},
+  "06-21": {"emoji": "🧘", "title": {"gu": "આંતરરાષ્ટ્રીય યોગ દિવસ", "hi": "अंतरराष्ट्रीय योग दिवस", "en": "International Yoga Day"}, "sub": {"gu": "સ્વસ્થ શરીર, સ્વચ્છ ઘર", "hi": "स्वस्थ तन, साफ घर", "en": "Healthy body, clean home"}},
+  "08-15": {"emoji": "🇮🇳", "title": {"gu": "સ્વતંત્રતા દિવસની શુભકામનાઓ", "hi": "स्वतंत्रता दिवस की शुभकामनाएं", "en": "Happy Independence Day"}, "sub": {"gu": "જય હિન્દ", "hi": "जय हिंद", "en": "Jai Hind"}},
+  "09-05": {"emoji": "📚", "title": {"gu": "શિક્ષક દિવસની શુભકામનાઓ", "hi": "शिक्षक दिवस की शुभकामनाएं", "en": "Happy Teachers' Day"}, "sub": {"gu": "ગુરુજનોને વંદન", "hi": "गुरुजनों को वंदन", "en": "Thank you to every teacher"}},
+  "10-02": {"emoji": "🕊️", "title": {"gu": "ગાંધી જયંતી", "hi": "गांधी जयंती", "en": "Gandhi Jayanti"}, "sub": {"gu": "સ્વચ્છ ભારત દિવસ: સ્વચ્છતા એ સેવા છે", "hi": "स्वच्छ भारत दिवस: स्वच्छता ही सेवा है", "en": "Swachh Bharat Diwas: cleanliness is service"}},
+  "10-15": {"emoji": "🧼", "product": "handwash", "title": {"gu": "વૈશ્વિક હાથ ધોવા દિવસ", "hi": "वैश्विक हाथ धुलाई दिवस", "en": "Global Handwashing Day"}, "sub": {"gu": "સ્વચ્છ હાથ, સ્વસ્થ પરિવાર", "hi": "साफ हाथ, स्वस्थ परिवार", "en": "Clean hands, healthy family"}},
+  "10-31": {"emoji": "🇮🇳", "title": {"gu": "સરદાર પટેલ જયંતી", "hi": "सरदार पटेल जयंती", "en": "Sardar Patel Jayanti"}, "sub": {"gu": "રાષ્ટ્રીય એકતા દિવસ", "hi": "राष्ट्रीय एकता दिवस", "en": "National Unity Day"}},
+  "11-14": {"emoji": "🎈", "title": {"gu": "બાળ દિવસની શુભકામનાઓ", "hi": "बाल दिवस की शुभकामनाएं", "en": "Happy Children's Day"}, "sub": {"gu": "નાના હાથ, મોટા સપના", "hi": "नन्हे हाथ, बड़े सपने", "en": "Small hands, big dreams"}},
+  "11-19": {"emoji": "🚽", "product": "toilet", "title": {"gu": "વિશ્વ શૌચાલય દિવસ", "hi": "विश्व शौचालय दिवस", "en": "World Toilet Day"}, "sub": {"gu": "સ્વચ્છ શૌચાલય, સ્વસ્થ જીવન", "hi": "साफ शौचालय, स्वस्थ जीवन", "en": "Clean toilets, healthy lives"}},
+  "11-26": {"emoji": "📜", "title": {"gu": "બંધારણ દિવસ", "hi": "संविधान दिवस", "en": "Constitution Day"}, "sub": {"gu": "આપણું બંધારણ, આપણું ગૌરવ", "hi": "हमारा संविधान, हमारा गौरव", "en": "Our Constitution, our pride"}},
+  "12-15": {"emoji": "🙏", "title": {"gu": "સરદાર પટેલ પુણ્યતિથિ", "hi": "सरदार पटेल पुण्यतिथि", "en": "Sardar Patel Punyatithi"}, "sub": {"gu": "લોહપુરુષને શ્રદ્ધાંજલિ", "hi": "लौहपुरुष को श्रद्धांजलि", "en": "Tribute to the Iron Man of India"}},
+  "12-25": {"emoji": "🎄", "title": {"gu": "નાતાલની શુભકામનાઓ", "hi": "क्रिसमस की शुभकामनाएं", "en": "Merry Christmas"}, "sub": {"gu": "ખુશીઓ અને પ્રેમ વહેંચો", "hi": "खुशियां और प्यार बांटें", "en": "Spread joy and love"}}
+}

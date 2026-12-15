@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="gu">
+<head>
+<meta charset="utf-8">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+Bhai+2:wght@500;700;800&family=Baloo+2:wght@500;700;800&display=swap" rel="stylesheet">
+<style>
+  /* Brand colours taken from the Ghar Sathi logo: black, gold, leaf green */
+  :root {
+    --ink:   #0D0C09;
+    --deep:  #2B2210;
+    --aqua:  #E9C246;
+    --foam:  #FFF9E8;
+    --sun:   #F2CD52;
+    --leaf:  #9BD15A;
+    --card:  #FFFFFF;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { width: 1080px; height: 1920px; overflow: hidden; }
+  body {
+    font-family: 'Baloo Bhai 2', 'Baloo 2', 'Noto Sans Gujarati', 'Noto Sans Devanagari', sans-serif;
+    color: var(--foam);
+    background:
+      radial-gradient(circle at 85% 12%, rgba(233,194,70,.38) 0, transparent 38%),
+      radial-gradient(circle at 10% 70%, rgba(123,192,67,.18) 0, transparent 42%),
+      linear-gradient(170deg, var(--deep) 0%, var(--ink) 100%);
+    position: relative;
+  }
+  /* soap bubbles */
+  .bubble { position: absolute; border-radius: 50%; border: 3px solid rgba(242,205,82,.45);
+            background: radial-gradient(circle at 30% 28%, rgba(255,255,255,.55), rgba(255,255,255,.06) 55%); }
+  .b1 { width: 210px; height: 210px; left: 70px;  top: 560px; }
+  .b2 { width: 120px; height: 120px; right: 110px; top: 470px; }
+  .b3 { width: 80px;  height: 80px;  left: 300px; top: 420px; }
+  .b4 { width: 160px; height: 160px; right: 50px; top: 1120px; }
+  .b5 { width: 64px;  height: 64px;  left: 90px;  top: 1060px; }
+
+  /* Instagram covers roughly the top 250px and bottom 340px of a story, so keep content inside */
+  .safe { position: absolute; left: 72px; right: 72px; top: 250px; bottom: 340px; display: flex; flex-direction: column; }
+
+  .brand { display: flex; align-items: center; gap: 22px; }
+  .logo-pill { display: flex; align-items: center; filter: drop-shadow(0 10px 24px rgba(0,0,0,.5)); }
+  .logo-pill img { height: 150px; width: 150px; display: block; }
+  .brand-line { font-size: 34px; font-weight: 500; color: var(--aqua); line-height: 1.1; }
+
+  .hero { flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; gap: 18px; }
+  .emoji { font-family: 'Noto Color Emoji', sans-serif; font-size: 230px; line-height: 1; filter: drop-shadow(0 18px 30px rgba(0,0,0,.35)); }
+  .title { font-weight: 800; line-height: 1.12; color: #fff; max-width: 920px; }
+  .title-2 { font-size: 58px; font-weight: 700; color: var(--sun); line-height: 1.2; }
+  .title-3 { font-size: 46px; font-weight: 500; color: var(--foam); opacity: .9; line-height: 1.2; }
+  .sub { margin-top: 18px; font-size: 44px; font-weight: 500; color: var(--leaf); line-height: 1.3; max-width: 880px; }
+
+  .product { background: var(--card); color: var(--ink); border-radius: 44px; padding: 26px 34px; display: flex; align-items: center; gap: 30px; box-shadow: 0 24px 50px rgba(0,0,0,.35); }
+  .product img { height: 330px; width: 190px; object-fit: contain; flex: none; margin: -90px 0 -30px; filter: drop-shadow(0 14px 14px rgba(0,0,0,.3)); }
+  .p-name { font-size: 52px; font-weight: 800; line-height: 1.1; }
+  .p-name-en { font-size: 34px; font-weight: 500; opacity: .7; }
+  .p-price { margin-top: 8px; display: inline-block; background: var(--sun); border-radius: 999px; padding: 4px 22px; font-size: 36px; font-weight: 700; }
+  .contact { margin-top: 26px; display: flex; justify-content: space-between; font-size: 38px; font-weight: 700; color: var(--foam); }
+  .contact span:first-child { color: var(--sun); }
+</style>
+</head>
+<body>
+  <div class="bubble b1"></div><div class="bubble b2"></div><div class="bubble b3"></div>
+  <div class="bubble b4"></div><div class="bubble b5"></div>
+
+  <div class="safe">
+    <div class="brand">
+      <div class="logo-pill"><img src="{{LOGO}}" alt="Ghar Sathi" onerror="this.parentNode.style.display='none'"></div>
+      <div class="brand-line">{{BRAND_LINE}}</div>
+    </div>
+
+    <div class="hero">
+      <div class="emoji">{{EMOJI}}</div>
+      <div class="title" style="font-size:{{TITLE_SIZE}}px">{{TITLE_1}}</div>
+      {{TITLE_2_HTML}}
+      {{TITLE_3_HTML}}
+      <div class="sub">{{SUB}}</div>
+    </div>
+
+    <div class="product">
+      <img src="{{PRODUCT_IMG}}" alt="" onerror="this.style.display='none'">
+      <div>
+        <div class="p-name">{{PRODUCT_NAME_1}}</div>
+        <div class="p-name-en">{{PRODUCT_NAME_2}}</div>
+        <div class="p-price">{{PRODUCT_PRICE}}</div>
+      </div>
+    </div>
+
+    <div class="contact">
+      <span>WhatsApp {{PHONE}}</span>
+      <span>{{INSTAGRAM}}</span>
+    </div>
+  </div>
+
+</body>
+</html>
